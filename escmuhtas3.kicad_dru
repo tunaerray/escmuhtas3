@@ -1,0 +1,8 @@
+(version 1)
+
+# GCT USB4110 (J4): the locating-pin holes of KiCad's stock footprint sit 0.194 mm from the
+# outer USB pads. That is the connector maker's own pad layout, so the board-wide 0.25 mm
+# hole clearance is relaxed for this footprint only. Everything else keeps 0.25 mm.
+(rule "J4 USB4110 locating pins"
+	(condition "A.memberOfFootprint('J4') && B.memberOfFootprint('J4')")
+	(constraint hole_clearance (min 0.19mm)))

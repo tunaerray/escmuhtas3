@@ -1,0 +1,52 @@
+﻿Referans;Değer;MPN;BOM adedi;Önerilen sipariş adedi;Tedarikçi;Not
+C1,C15,C18,C21,C24,C26,C28,C36,C44;4.7uF;CL31B475KBHNNNE;9;14;Özdisan;Stoğu sipariş öncesi kontrol et
+C11,C32,C34,C39,C50;1uF;CL10B105KA8NNNC;5;10;Özdisan;Stoğu sipariş öncesi kontrol et
+C3,C4,C6,C7,C8,C9,C13,C14,C16,C19,C22,C33,C35,C40,C41,C52,C53,C57,C58,C61,C62,C63;100nF;CL10B104KB8NNNC;22;27;Özdisan;Stoğu sipariş öncesi kontrol et
+C10,C12;10pF;CL10C100JB81PNC;2;7;Özdisan;Stoğu sipariş öncesi kontrol et
+C45,C51;10nF;CL10B103KB8NNNC;2;7;Özdisan;Stoğu sipariş öncesi kontrol et
+C17,C20,C23,C25,C27,C29;220uF;EEH-ZA1E221P;6;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C30,C31;22uF;CL31A226KAHNNNE;2;7;Özdisan;Stoğu sipariş öncesi kontrol et
+C37;2.2uF;CL21B225KAFNNNE;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C38;22nF;CL10B223KB8NNNC;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C42;100pF;GRM1885C1H101JA01D;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C43;10uF;CL21A106KAYNNNE;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C46;15nF;CL10B153KB8NNNC;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+C47,C48,C49;0.22uF;CL10B224KA8NNNC;3;8;Özdisan;Stoğu sipariş öncesi kontrol et
+C54,C59,C64;1nF;CL10B102KB8NNNC;3;8;Özdisan;Stoğu sipariş öncesi kontrol et
+C55,C56,C60;470pF;CL10B471KB8NNNC;3;8;Özdisan;Stoğu sipariş öncesi kontrol et
+D1;YELLOW;HL-PST-1608S29YC;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+D2;RED;LTST-C191KRKT;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+D3;STPS1L40A;STPS1L40A;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+D4;SMBJ5.0A;SMBJ5.0A-E3/52;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+F1;500mA;FSMD050-0805R;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+FB1;600 @ 100MHz;BLM18AG601SN1D;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+J1,J3;Conn_01x03;L-KLS1-207-1-03-S;2;3;Özdisan;Stoğu sipariş öncesi kontrol et
+J2;Conn_01x05;L-KLS1-207-1-05-S;1;2;Özdisan;Stoğu sipariş öncesi kontrol et
+J4;USB_C_Receptacle_USB2.0_16P;USB4110-GF-A;1;2;Özdisan;Stoğu sipariş öncesi kontrol et
+L1;22uH;ETQP3M220KVN;1;2;Özdisan;Kılıf 6,4x6x3 mm, tek tek satılıyor (24.12.2026: 3418 stokta)
+Q1,Q2,Q3,Q4,Q5,Q6;TPHR8504PL;TPHR8504PL,L1Q;6;8;e-komponent;
+R1,R8,R10,R21,R30,R31,R32,R33,R34,R35,R44,R46,R49,R51;10k;RC0603FR-0710KL;14;19;Özdisan;Stoğu sipariş öncesi kontrol et
+R2;0;0603SAF0000T5E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R3,R5,R12;1k;0603SAJ0102T5E;3;8;Özdisan;Stoğu sipariş öncesi kontrol et
+R4;680;0603SAJ0681T5E;1;6;Özdisan;R4 değişikliği (560→680 Ω)
+R6,R7;5.1k;0603SAJ0512T5E;2;7;Özdisan;Stoğu sipariş öncesi kontrol et
+R9;100k;RC0603FR-07100KL;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R13,R14,R15,R16,R17,R18;33;RC0603JR-0733RL;6;11;Özdisan;Stoğu sipariş öncesi kontrol et
+R19;1M;RC0603FR-071ML;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R20;52.3k;0603SAF5232T5E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R11,R22;20k;0603SAF2002T5E;2;7;Özdisan;R11 düzeltmesi (27k→20k)
+R23;200k;0603SAF2003T5E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R24,R25,R26,R27,R28,R29;10;0603SAF100JT5E;6;100;Özdisan;Kapı direnci 4.7→10 Ω oldu; en az 100 adet satılıyor (23.12.2026: 1100 stokta)
+R36,R37,R38;1m;PU3921FKMP90R001L;3;4;Özdisan;Stoğu sipariş öncesi kontrol et
+R41;47k;0603SAF4702T5E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R42;6.8k;0603SAF6801T5E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+R43,R48,R52;100;0603SAF1000T5E;3;8;Özdisan;Stoğu sipariş öncesi kontrol et
+R39,R40,R45,R47,R50;2.2k;0603SAF2201T5E;5;100;Özdisan;En az 100 adet satılıyor (24.12.2026: 979 stokta)
+TH1;NTC 10k;TSM1B103F3381RZ;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+U1;STM32G431RBTx;STM32G431RBT6;1;2;e-komponent;Özdisan stoğunda yok
+U2;ACPL-M61L;ACPL-M61L-500E;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+U3;SRV05-4;SRV05-4.TCT;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+U4;DRV8302;DRV8302DCAR;1;2;Özdisan;22.12.2026: 245 adet stokta
+U5;TLV70433DBVR;TLV70433DBVR;1;6;Özdisan;Stoğu sipariş öncesi kontrol et
+U6,U7,U8;INA181;INA181A1IDBVT;3;5;e-komponent;
+Y1;8MHz;RH100-8.000-10-1010-EXT-;1;2;Özdisan;Stoğu sipariş öncesi kontrol et

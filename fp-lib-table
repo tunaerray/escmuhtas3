@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ESC_Footprints") (type "KiCad") (uri "${KIPRJMOD}/ESC_Footprints.pretty") (options "") (descr "ESC projesi footprintleri (proje klasöründe)"))
+)

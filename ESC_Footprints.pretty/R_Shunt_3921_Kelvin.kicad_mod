@@ -1,0 +1,140 @@
+(footprint "R_Shunt_3921_Kelvin"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "3921 (10.0x5.2 mm) metal strip shunt, Kelvin sense pads at inner pad edges; land pattern per Vishay WSLP3921 (doc 30176): pad 2.70x6.20 mm, gap 5.60 mm. Pads 1-2 current, 3-4 sense (net-tied to 1 and 2). https://www.vishay.com/doc?30176")
+	(tags "shunt current sense Kelvin 3921 WSLP3921 PU3921")
+	(property "Reference" "REF**"
+		(at 0 -4.4 0)
+		(layer "F.SilkS")
+		(uuid "80de6852-0d75-4db2-be5b-a84a5ef0735f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Shunt_3921_Kelvin"
+		(at 0 4.4 0)
+		(layer "F.Fab")
+		(uuid "39134cf4-41d9-4c0b-9100-7032ba76b74d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(net_tie_pad_groups "1, 3" "2, 4")
+	(fp_rect
+		(start -5 -2.6)
+		(end 5 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "bf761155-78ef-4517-9132-9fd34d0b4411")
+	)
+	(fp_line
+		(start -3 -2.6)
+		(end -3 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a9de5f3-e7ae-448d-b043-2ed762b152be")
+	)
+	(fp_line
+		(start 3 -2.6)
+		(end 3 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1ee4d5ec-a699-49dd-b5e8-8c4b8dd251f3")
+	)
+	(fp_line
+		(start -2.45 -2.75)
+		(end 2.45 -2.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f849add-22ae-4f29-9338-e91e33e7cba5")
+	)
+	(fp_line
+		(start -2.45 2.75)
+		(end 2.45 2.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "546366d8-1ea5-4442-8531-6a2798cc7e34")
+	)
+	(fp_rect
+		(start -5.75 -3.35)
+		(end 5.75 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "77ff159a-de01-4301-80d7-6f64dd3abd3b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "11f00e4e-fe30-4221-8e5a-abd6bce2c4c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.15 0)
+		(size 2.7 6.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "09153e01-c1b7-4526-9c90-13d0e5af0241")
+	)
+	(pad "2" smd rect
+		(at 4.15 0)
+		(size 2.7 6.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c7199621-d4f2-4c80-b96a-2c94768a2639")
+	)
+	(pad "3" smd rect
+		(at -2.8 0)
+		(size 0.6 0.6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "bf7c5522-6fd3-4676-aee6-8d641aca58f0")
+	)
+	(pad "4" smd rect
+		(at 2.8 0)
+		(size 0.6 0.6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "fa88c485-c821-47db-be7a-b4d8454b55de")
+	)
+	(model "${KIPRJMOD}/ESC_Footprints.3dshapes/R_Shunt_YAGEO_PU3921.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
