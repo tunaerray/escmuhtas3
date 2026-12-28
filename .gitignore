@@ -1,0 +1,14 @@
+# KiCad: kişisel ayar ve geçici dosyalar
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+*.kicad_*-bak
+fp-info-cache
+\#auto_saved_files\#
+.history/
+*_drc_violations.json
+
+# Yerel yedekler
+yedek_*/
+yarim_cizim_yedek_*/
