@@ -110,3 +110,9 @@ KiCad 10 ile `escmuhtas3.kicad_pro` dosyasını aç. Ayak izi kütüphanesi proj
 | `ESC_Footprints.pretty`, `ESC_Footprints.3dshapes` | Projeye özel ayak izleri ve 3B modeller |
 | `uretim/` | Gerber, sipariş listesi, yerleşim dosyası, montaj sayfası, STEP |
 | `docs/` | Şema PDF'i ve görseller |
+
+## Lisans
+
+Copyright (c) 2026 Tuna Eray Demirezen
+
+Bu tasarım [CERN-OHL-P-2.0](LICENSE) (CERN Open Hardware Licence Version 2 - Permissive) ile paylaşılmıştır. Tasarım olduğu gibi sunulur, hiçbir garanti verilmez. Lisans yalnızca bana ait tasarım dosyalarını kapsar; üreticilere ait 3D modeller, semboller ve footprint'ler kendi şartlarına tabidir. USB konnektörünün 3D modeli GCT'ye aittir.
